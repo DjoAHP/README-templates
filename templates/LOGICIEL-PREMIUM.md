@@ -49,6 +49,11 @@
 {{DESCRIPTION}}
 </p>
 
+<!-- Gif de démo (optionnel) : supprime ce bloc si tu n'as pas de démo. -->
+<p align="center">
+  <img src="assets/docs/demo.gif" alt="{{APP_NAME}} : {{TAGLINE}}" width="880">
+</p>
+
 <img src="assets/docs/separator.svg" alt="" width="100%" height="4">
 
 ## 📑 Sommaire

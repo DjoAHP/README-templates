@@ -85,10 +85,11 @@ Blocs **variables** (composés projet par projet, avec exemples commentés in-li
 </div>
 7. Séparateur
 8. Description {{DESCRIPTION}}
-9. C6 — Sommaire (ancres emoji)
-10. Séparateur
-11. C3 — Fonctionnalités ({{FEATURES}})
-12. C1 — Installation (alerts)
+9. Gif de démo (optionnel)
+10. C6 — Sommaire (ancres emoji)
+11. Séparateur
+12. C3 — Fonctionnalités ({{FEATURES}})
+13. C1 — Installation (alerts)
 ```
 
 Fin du gabarit après la section Installation (pas d'Architecture ni de FAQ).

@@ -46,6 +46,11 @@ Instance du gabarit premium, servie comme banc d'essai pour valider le rendu liv
 (bannière clair/sombre, badge de version, badges de stack, alertes).
 </p>
 
+<!-- Gif de démo -->
+<p align="center">
+  <img src="assets/docs/demo.gif" alt="README Templates Premium" width="880">
+</p>
+
 <img src="assets/docs/separator.svg" alt="" width="100%" height="4">
 
 ## 📑 Sommaire

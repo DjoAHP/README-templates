@@ -1,7 +1,19 @@
+<!--
+  ============================================================
+  GABARIT « LOGICIEL PREMIUM » — instance réelle
+  Dépôt : DjoAHP/README-templates
+  Couleur d'accent : 688ED6
+  ============================================================
+-->
 <div align="center">
-  <img src="assets/docs/banner.webp" alt="README Templates" width="100%">
+
+  <!-- Bannière différente selon le thème GitHub (clair / sombre) -->
+  <img src="assets/docs/banner_light.webp#gh-light-mode-only" alt="README Templates" width="100%">
+  <img src="assets/docs/banner.webp#gh-dark-mode-only" alt="README Templates" width="100%">
+
   <h1>README Templates</h1>
 
+  <!-- Badge de version unique (mène à la liste des releases) -->
   <p>
     <a href="https://github.com/DjoAHP/README-templates/releases">
       <img
@@ -10,40 +22,76 @@
     </a>
   </p>
 
+  <p><strong>Des en-têtes README réutilisables pour mes logiciels.</strong></p>
+
+  <!-- Badges « tech stack » avec logos -->
+  <p>
+    <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown">
+    <img src="https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=white" alt="SVG">
+    <img src="https://img.shields.io/badge/Shields.io-2F80ED?style=flat-square&logo=shieldsdotio&logoColor=white" alt="Shields.io">
+  </p>
+
   <p>
     <a href="https://github.com/DjoAHP/README-templates/releases/latest">
       <img src="assets/docs/windows.svg" alt="Download for Windows" height="48">
     </a>
   </p>
 
-  <p><strong>Des en-têtes README réutilisables pour mes logiciels.</strong></p>
 </div>
 
+<!-- Séparateur : trait fin dégradé (affiché à height=4 pour rester fin) -->
+<img src="assets/docs/separator.svg" alt="" width="100%" height="4">
+
 <p align="center">
-Ce dépôt est un banc d'essai : il sert à valider le rendu des gabarits de README
-avant de les réutiliser sur mes vrais projets. Le contenu ci-dessus est une
-instance réelle du gabarit <code>templates/LOGICIEL.md</code>, remplie avec les
-jetons de ce dépôt. L'objectif est de vérifier concrètement, sur GitHub, que la
-bannière s'affiche en pleine largeur, que le badge de version pointe sur la
-dernière release, que le bouton Windows mène au téléchargement, et que la démo
-animée s'intègre proprement dans la page.
+Ce dépôt regroupe mes gabarits d'en-tête README, prêts à copier dans mes projets.
+Il fait aussi office de banc d'essai : ce README est une instance réelle du
+gabarit <code>templates/LOGICIEL-PREMIUM.md</code>, ce qui valide le rendu des
+badges dynamiques et des images clair/sombre directement sur GitHub.
 </p>
 
 <p align="center">
   <img src="assets/docs/demo.gif" alt="README Templates : Des en-têtes README réutilisables pour mes logiciels." width="880">
 </p>
 
----
+<img src="assets/docs/separator.svg" alt="" width="100%" height="4">
 
-## Gabarits disponibles
+## 📑 Sommaire
+
+- [✨ Fonctionnalités](#-fonctionnalités)
+- [📦 Installation](#-installation)
+- [🧩 Gabarits disponibles](#-gabarits-disponibles)
+- [🚀 Utilisation](#-utilisation)
+
+<img src="assets/docs/separator.svg" alt="" width="100%" height="4">
+
+## ✨ Fonctionnalités
+
+| | Fonctionnalité | Description |
+|---|---|---|
+| 🧩 | **Gabarits prêts** | Sobre et premium, à copier-coller |
+| 🌗 | **Bannière clair/sombre** | Une image adaptée à chaque thème |
+| 🔖 | **Badge de version dynamique** | Mis à jour automatiquement via Shields.io |
+| 🎛️ | **Tout configurable** | Jetons `{{...}}` et couleur d'accent |
+
+## 📦 Installation
+
+> [!IMPORTANT]
+> Les gabarits supposent un dépôt **public** : les badges dynamiques Shields.io
+> n'utilisent que des données publiques.
+
+> [!TIP]
+> Copie le gabarit et le dossier `assets/docs/` dans ton dépôt, puis remplace les
+> jetons `{{...}}` par tes valeurs.
+
+## 🧩 Gabarits disponibles
 
 - `templates/LOGICIEL.md` — en-tête pour un dépôt de **logiciel** (avec exécutable).
 - `templates/LOGICIEL-PREMIUM.md` — variante **riche** (bannière clair/sombre, badges tech stack, sommaire, alertes).
-- `README-PREMIUM.md` — instance remplie du gabarit premium, servant de banc d'essai.
+- `README-PREMIUM.md` — instance remplie du gabarit premium, servant d'exemple.
 
-## Utilisation
+## 🚀 Utilisation
 
-1. Copier `templates/LOGICIEL.md` dans le nouveau dépôt.
+1. Copier `templates/LOGICIEL.md` (ou `templates/LOGICIEL-PREMIUM.md`) dans le nouveau dépôt.
 2. Copier le dossier `assets/docs/` à la racine (mêmes noms de fichiers).
 3. Remplacer tous les jetons `{{...}}` (nom, compte, dépôt, couleur, accroche, description).
 4. (Premium) Fournir `assets/docs/banner_light.webp` (mode clair) et `assets/docs/separator.svg`.
