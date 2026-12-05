@@ -42,7 +42,7 @@ le gabarit **Logiciel**. Chaque bloc est indépendant.
 </div>
 
 <!-- A2 : séparateur SVG maison, discret (local, aucun service externe) -->
-<img src="assets/docs/separator.svg?v=3" alt="" width="100%" height="4">
+<img src="assets/docs/separator.svg?v=4" alt="" width="100%" height="4">
 
 <p align="center">
 Description complète de l'application (paragraphe de présentation).
@@ -54,7 +54,7 @@ Description complète de l'application (paragraphe de présentation).
 - [✨ Fonctionnalités](#-fonctionnalités)
 - [📦 Installation](#-installation)
 
-<img src="assets/docs/separator.svg?v=3" alt="" width="100%" height="4">
+<img src="assets/docs/separator.svg?v=4" alt="" width="100%" height="4">
 
 <!-- C3 : grille de fonctionnalités (emoji + tableau) -->
 ## ✨ Fonctionnalités
