@@ -291,22 +291,22 @@ Expected: `{"tagName":"v0.1.0","isLatest":true}`.
 **Files:**
 - Modify (si nécessaire): `README.md`, `templates/LOGICIEL.md`
 
-- [ ] **Step 1: Vérifier le badge de version (endpoint públicos Shields.io)**
+- [x] **Step 1: Vérifier le badge de version** ✅ (v0.1.0)
 
 Run: `curl -s "https://img.shields.io/github/v/release/DjoAHP/README-templates?label=version&color=688ED6&filter=v*" | grep -o 'v0.1.0' | head -1`
 Expected: `v0.1.0` (le badge contient la version).
 
-- [ ] **Step 2: Vérifier que les assets sont accessibles publiquement**
+- [x] **Step 2: Vérifier que les assets sont accessibles publiquement** ✅ (200)
 
 Run: `curl -s -o /dev/null -w "%{http_code}\n" "https://raw.githubusercontent.com/DjoAHP/README-templates/main/assets/docs/banner.webp"`
 Expected: `200`.
 
-- [ ] **Step 3: Ouvrir la page pour contrôle visuel**
+- [x] **Step 3: Ouvrir la page pour contrôle visuel** ✅ (confirmé par l'utilisateur)
 
 Run: `gh repo view DjoAHP/README-templates --web`
 Expected (à l'œil) : bannière pleine largeur, titre, badge version bleu `688ED6` cliquable, bouton Windows cliquable, accroche, description, gif.
 
-- [ ] **Step 4: Ajuster si le rendu ne convient pas**
+- [x] **Step 4: Ajuster si le rendu ne convient pas** ✅ (aucun ajustement nécessaire)
 
 Cas connus et replis :
 - **Bannière trop grande / mal cadrée** → remplacer `width="100%"` par `width="880"` dans `README.md` **et** `templates/LOGICIEL.md`.
@@ -321,7 +321,7 @@ git commit -m "fix: ajustement du rendu de l'en-tête"
 git push
 ```
 
-- [ ] **Step 5: Consigner le résultat**
+- [x] **Step 5: Consigner le résultat** ✅ (b90cdc6)
 
 Ajouter une ligne datée dans `BRAINSTORM_PLAN.md` :
 ```markdown
