@@ -61,6 +61,7 @@ badges dynamiques et des images clair/sombre directement sur GitHub.
 - [📦 Installation](#-installation)
 - [🧩 Gabarits disponibles](#-gabarits-disponibles)
 - [🚀 Utilisation](#-utilisation)
+- [🧭 Workflow dans un nouveau projet](#-workflow-dans-un-nouveau-projet)
 
 <img src="assets/docs/separator.svg" alt="" width="100%" height="4">
 
@@ -96,3 +97,31 @@ badges dynamiques et des images clair/sombre directement sur GitHub.
 3. Remplacer tous les jetons `{{...}}` (nom, compte, dépôt, couleur, accroche, description).
 4. (Premium) Fournir `assets/docs/banner_light.webp` (mode clair) et `assets/docs/separator.svg`.
 5. (Premium) Éditer la couleur `#688ED6` dans `separator.svg` selon l'application.
+
+## 🧭 Workflow dans un nouveau projet
+
+Dans chaque nouveau projet, copie :
+
+```text
+mon-projet/
+├── assets/
+│   └── docs/                     # éléments visuels (noms fixes) + copie du gabarit
+│       ├── banner.webp
+│       ├── banner_light.webp
+│       ├── separator.svg
+│       ├── windows.svg
+│       ├── demo.gif
+│       ├── logo.svg
+│       └── LOGICIEL-PREMIUM.md   # le gabarit choisi (sobre ou premium)
+├── AGENTS-PORTABLE.md            # instructions pour l'agent
+└── README.md                     # généré
+```
+
+Puis demande à l'agent :
+
+> « Réfère-toi à **LOGICIEL-PREMIUM.md** pour rédiger le README de ce projet. »
+
+L'agent lit le gabarit dans `assets/docs/`, déduit ce qu'il peut de lui-même (nom,
+dépôt via `git remote`, stack via `package.json`), **demande** ce qui est subjectif
+(accroche, description, couleur d'accent), remplace les jetons `{{...}}` et rédige
+le `README.md` à la racine du projet.
