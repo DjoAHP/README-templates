@@ -53,9 +53,6 @@ Description complète de l'application (paragraphe de présentation).
 
 - [✨ Fonctionnalités](#-fonctionnalités)
 - [📦 Installation](#-installation)
-- [🚀 Utilisation](#-utilisation)
-- [🏗️ Architecture](#️-architecture)
-- [❓ FAQ](#-faq)
 
 <img src="assets/docs/separator.svg" alt="" width="100%">
 
@@ -87,34 +84,6 @@ Description complète de l'application (paragraphe de présentation).
 > [!NOTE]
 > Une version macOS est à l'étude.
 
-<!-- C5 : diagramme Mermaid (natif GitHub) -->
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    UI[🖥️ Interface React] --> Core[⚙️ Moteur Tauri]
-    Core --> DB[(🗄️ Base SQLite)]
-    Core --> API{{☁️ API distante}}
-    DB --> Cache[📦 Cache local]
-```
-
-<!-- C2 : sections repliables -->
-## ❓ FAQ
-
-<details>
-<summary><strong>L'application est-elle gratuite ?</strong></summary>
-
-Oui, entièrement gratuite et open source.
-
-</details>
-
-<details>
-<summary><strong>Où sont stockées mes données ?</strong></summary>
-
-En local, dans une base SQLite. Rien n'est envoyé sur un serveur.
-
-</details>
-
 ---
 
-<p align="center"><em>Fin de l'aperçu — A1 · A2 · B2 · C1 · C2 · C3 · C5 · C6</em></p>
+<p align="center"><em>Fin de l'aperçu — A1 · A2 · B2 · C1 · C3 · C6</em></p>

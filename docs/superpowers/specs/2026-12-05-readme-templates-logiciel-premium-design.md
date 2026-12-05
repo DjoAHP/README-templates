@@ -17,8 +17,8 @@ gabarit sobre existant. L'utilisateur choisit selon le projet :
 - `templates/LOGICIEL-PREMIUM.md` → riche (nouveau, ce spec).
 
 Toutes les techniques retenues sont **vérifiées** : natives GitHub
-(image clair/sombre, alerts, Mermaid, `<details>`) ou Shields.io. Aucune n'est
-interdite par l'assainissement HTML de GitHub.
+(image clair/sombre, alerts) ou Shields.io. Aucune n'est interdite par
+l'assainissement HTML de GitHub.
 
 ---
 
@@ -27,14 +27,14 @@ interdite par l'assainissement HTML de GitHub.
 | Bloc | Technique | Décision |
 |---|---|---|
 | **A1** | Bannière **clair/sombre** (`#gh-light-mode-only` / `#gh-dark-mode-only`) | ✅ Retenu — **validé visuellement** par l'utilisateur |
-| **A2** | Séparateur SVG **trait fin** dégradé, estompé aux extrémités | ✅ Retenu (sans élément central) |
+| **A2** | Séparateur SVG **trait très fin** dégradé, estompé aux extrémités | ✅ Retenu (fin, sans élément central) |
 | **B1/B3** | Rangée de badges + style `for-the-badge` | ❌ Rejeté (« ne sert à rien ») |
 | **B2** | Badges **tech stack** avec logos (`?logo=…`) | ✅ Retenu |
 | **Ver.** | **Un seul** badge de version (style normal) | ✅ Retenu (décision (a)) |
 | **C1** | **Alerts** GitHub (`[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`) | ✅ Retenu |
-| **C2** | Sections **repliables** `<details>` (FAQ) | ✅ Retenu |
+| **C2** | Sections **repliables** `<details>` (FAQ) | ❌ Retiré (trop chargé) |
 | **C3** | **Grille de fonctionnalités** (emoji + tableau) | ✅ Retenu |
-| **C5** | Diagramme **Mermaid** (architecture) | ✅ Retenu |
+| **C5** | Diagramme **Mermaid** (architecture) | ❌ Retiré (trop chargé) |
 | **C6** | **Sommaire** ancré avec emojis | ✅ Retenu |
 | **D2** | Statistiques via **service externe** | ❌ Retiré (fragile) |
 
@@ -89,9 +89,9 @@ Blocs **variables** (composés projet par projet, avec exemples commentés in-li
 10. Séparateur
 11. C3 — Fonctionnalités ({{FEATURES}})
 12. C1 — Installation (alerts)
-13. C5 — Architecture (Mermaid)
-14. C2 — FAQ (<details>)
 ```
+
+Fin du gabarit après la section Installation (pas d'Architecture ni de FAQ).
 
 ---
 
@@ -100,7 +100,7 @@ Blocs **variables** (composés projet par projet, avec exemples commentés in-li
 Même méthode que pour le gabarit sobre : une **instance réelle** dans le dépôt
 banc d'essai (`README-PREMIUM.md`), lue sur GitHub, avec :
 - bascule clair/sombre pour valider A1 ;
-- contrôle que Mermaid, alerts et `<details>` s'affichent ;
+- contrôle que les alerts et le tableau de fonctionnalités s'affichent ;
 - vérification que le badge version pointe sur la release réelle (`v0.1.0`).
 
 ---
@@ -120,9 +120,8 @@ banc d'essai (`README-PREMIUM.md`), lue sur GitHub, avec :
 |---|---|
 | Bannière clair/sombre invisible si GitHub ne gère pas les fragments | Validé visuellement par l'utilisateur ; repli = une seule bannière |
 | Ordre `#gh-light-mode-only` inversé | Convention : light = mode clair, dark = mode sombre |
+| Séparateur trop épais | Trait réduit (viewBox raccourci, hauteur 1) ; vérifié à l'aperçu |
 | Séparateur en `#688ED6` figé | Documenté : à éditer dans `separator.svg` |
-| Mermaid non rendu hors GitHub | Natif GitHub ; testé dans le banc d'essai |
-| Détail Mermaid : `{{...}}` interprété | Attention aux accolades dans le diagramme (échapper si besoin) |
 | Jeton `{{...}}` oublié | Visible tel quel au rendu ; vérifié par grep |
 
 ---
