@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115.43" height="40" viewBox="0 0 115.43 40" role="img" aria-labelledby="title">
+  <title id="title">Download for Windows</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#304966"/>
+      <stop offset="1" stop-color="#20334d"/>
+    </linearGradient>
+    <linearGradient id="windowsBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58c6ff"/>
+      <stop offset="1" stop-color="#1683e8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="114.43" height="39" rx="9" fill="url(#background)" stroke="#314157"/>
+  <g fill="url(#windowsBlue)">
+    <path d="M11.5 11.5 19 10.5v7.4h-7.5z"/>
+    <path d="m20.5 10.3 7.5-1.1v8.7h-7.5z"/>
+    <path d="M11.5 19.4H19v7.4l-7.5-1z"/>
+    <path d="M20.5 19.4H28v8.7l-7.5-1z"/>
+  </g>
+  <text x="36" y="16.2" fill="#d2dceb" font-family="Arial, Helvetica, sans-serif" font-size="7.4" font-weight="600" letter-spacing=".65">DOWNLOAD FOR</text>
+  <text x="35.7" y="29" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" letter-spacing=".1">Windows</text>
+</svg>

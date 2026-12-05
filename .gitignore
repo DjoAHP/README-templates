@@ -1,0 +1,7 @@
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+
+# Node (prépare le futur générateur)
+node_modules/
