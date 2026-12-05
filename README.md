@@ -38,9 +38,13 @@ animée s'intègre proprement dans la page.
 ## Gabarits disponibles
 
 - `templates/LOGICIEL.md` — en-tête pour un dépôt de **logiciel** (avec exécutable).
+- `templates/LOGICIEL-PREMIUM.md` — variante **riche** (bannière clair/sombre, badges tech stack, sommaire, alertes).
+- `README-PREMIUM.md` — instance remplie du gabarit premium, servant de banc d'essai.
 
 ## Utilisation
 
 1. Copier `templates/LOGICIEL.md` dans le nouveau dépôt.
 2. Copier le dossier `assets/docs/` à la racine (mêmes noms de fichiers).
 3. Remplacer tous les jetons `{{...}}` (nom, compte, dépôt, couleur, accroche, description).
+4. (Premium) Fournir `assets/docs/banner_light.webp` (mode clair) et `assets/docs/separator.svg`.
+5. (Premium) Éditer la couleur `#688ED6` dans `separator.svg` selon l'application.

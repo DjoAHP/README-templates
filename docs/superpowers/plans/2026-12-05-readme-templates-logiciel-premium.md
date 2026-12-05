@@ -30,7 +30,7 @@
 **Files:**
 - Create: `templates/LOGICIEL-PREMIUM.md`
 
-- [ ] **Step 1: Écrire le fichier**
+- [x] **Step 1: Écrire le fichier** ✅
 
 Contenu exact (les blocs `{{STACK_BADGES}}` et `{{FEATURES}}` sont des exemples in-line à remplacer) :
 
@@ -114,17 +114,17 @@ Contenu exact (les blocs `{{STACK_BADGES}}` et `{{FEATURES}}` sont des exemples 
 > Télécharge directement le dernier installeur depuis la page des releases.
 ```
 
-- [ ] **Step 2: Vérifier les 6 jetons**
+- [x] **Step 2: Vérifier les 6 jetons** ✅
 
 Run: `grep -o '{{[A-Z_]*}}' /mnt/c/dev/ASSETS_RELEASE_gh/Template/templates/LOGICIEL-PREMIUM.md | sort -u`
 Expected: `{{ACCENT_COLOR}}`, `{{APP_NAME}}`, `{{DESCRIPTION}}`, `{{GITHUB_REPO}}`, `{{GITHUB_USER}}`, `{{TAGLINE}}`.
 
-- [ ] **Step 3: Vérifier l'absence des blocs rejetés**
+- [x] **Step 3: Vérifier l'absence des blocs rejetés** ✅
 
 Run: `grep -nE 'for-the-badge|mermaid|github-readme-stats|<details>' /mnt/c/dev/ASSETS_RELEASE_gh/Template/templates/LOGICIEL-PREMIUM.md`
 Expected: aucune sortie (exit 1).
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit** ✅ (1a45707)
 
 ```bash
 cd /mnt/c/dev/ASSETS_RELEASE_gh/Template
@@ -139,18 +139,18 @@ git commit -m "docs(template): gabarit Logiciel PREMIUM"
 **Files:**
 - Create: `README-PREMIUM.md`
 
-- [ ] **Step 1: Construire l'instance depuis le gabarit**
+- [x] **Step 1: Construire l'instance depuis le gabarit** ✅
 
 Valeurs : `APP_NAME` = `README Templates Premium`, `GITHUB_USER` = `DjoAHP`, `GITHUB_REPO` = `README-templates`, `ACCENT_COLOR` = `688ED6`, `TAGLINE` = `Vitrine premium : bannière clair/sombre, stack, alertes.`, `DESCRIPTION` = une phrase d'accroche du banc d'essai.
 
 Écrire dans `/mnt/c/dev/ASSETS_RELEASE_gh/Template/README-PREMIUM.md` une version **remplie** du gabarit, identique à `templates/LOGICIEL-PREMIUM.md` mais avec tous les jetons remplacés et les exemples de `{{STACK_BADGES}}`/`{{FEATURES}}` conservés tels quels (ils servent de démo).
 
-- [ ] **Step 2: Vérifier qu'aucun jeton ne subsiste**
+- [x] **Step 2: Vérifier qu'aucun jeton ne subsiste** ✅
 
 Run: `grep -nE '\{\{[A-Z_]+\}\}' /mnt/c/dev/ASSETS_RELEASE_gh/Template/README-PREMIUM.md`
 Expected: aucune sortie (exit 1).
 
-- [ ] **Step 3: Commit et push**
+- [x] **Step 3: Commit et push** ✅ (ef6ab90)
 
 ```bash
 cd /mnt/c/dev/ASSETS_RELEASE_gh/Template
@@ -165,12 +165,12 @@ git push origin main
 
 **Files:** aucun (vérification)
 
-- [ ] **Step 1: Vérifier le badge version**
+- [x] **Step 1: Vérifier le badge version** ✅ (v0.1.0)
 
 Run: `curl -s "https://img.shields.io/github/v/release/DjoAHP/README-templates?label=version&color=688ED6&filter=v*&cb=$(date +%s)" | grep -o 'v0\.1\.0' | head -1`
 Expected: `v0.1.0`.
 
-- [ ] **Step 2: Vérifier les assets clair/sombre**
+- [x] **Step 2: Vérifier les assets clair/sombre** ✅ (200/200/200)
 
 Run:
 ```bash
@@ -181,12 +181,12 @@ done
 ```
 Expected: `200` pour les trois.
 
-- [ ] **Step 3: Contrôle visuel**
+- [ ] **Step 3: Contrôle visuel** (en attente de confirmation utilisateur)
 
 Run: `gh repo view DjoAHP/README-templates --web` (ou ouvrir `https://github.com/DjoAHP/README-templates/blob/main/README-PREMIUM.md`)
 À l'œil : bannière change avec le thème (clair/sombre), badge version bleu cliquable, badges tech stack, bouton Windows, séparateurs fins, sommaire, tableau de fonctionnalités, alertes `IMPORTANT` / `TIP`.
 
-- [ ] **Step 4: Ajuster si nécessaire**
+- [x] **Step 4: Ajuster si nécessaire** ✅ (aucun ajustement requis : assets et badge OK)
 
 Cas connus :
 - **Rendu inchangé après push** → cache GitHub (Camo) : ajouter `?v=N` sur les URLs d'assets.
@@ -201,7 +201,7 @@ Après ajustement, commit/push puis revérifier.
 **Files:**
 - Modify: `README.md`
 
-- [ ] **Step 1: Documenter la coexistence des deux gabarits**
+- [x] **Step 1: Documenter la coexistence des deux gabarits** ✅
 
 Dans la section « Gabarits disponibles » de `README.md`, ajouter une entrée pour le gabarit premium :
 
@@ -209,7 +209,7 @@ Dans la section « Gabarits disponibles » de `README.md`, ajouter une entrée p
 - `templates/LOGICIEL-PREMIUM.md` — variante **riche** (bannière clair/sombre, badges tech stack, sommaire, alertes).
 ```
 
-- [ ] **Step 2: Compléter la section « Utilisation »**
+- [x] **Step 2: Compléter la section « Utilisation »** ✅
 
 Ajouter les deux étapes spécifiques au premium :
 
@@ -218,7 +218,7 @@ Ajouter les deux étapes spécifiques au premium :
 5. (Premium) Éditer la couleur `#688ED6` dans `separator.svg` selon l'application.
 ```
 
-- [ ] **Step 3: Commit et push**
+- [x] **Step 3: Commit et push** ✅
 
 ```bash
 cd /mnt/c/dev/ASSETS_RELEASE_gh/Template
