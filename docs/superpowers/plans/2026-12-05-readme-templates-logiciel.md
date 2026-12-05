@@ -261,7 +261,7 @@ Expected: `origin` → `https://github.com/DjoAHP/README-templates.git` ; un com
 
 **Files:** aucun (opération distante)
 
-- [ ] **Step 1: Créer et pousser un tag `v0.1.0`**
+- [x] **Step 1: Créer et pousser un tag `v0.1.0`** ✅
 
 Run:
 ```bash
@@ -271,7 +271,7 @@ git push origin v0.1.0
 ```
 Expected: le tag est poussé.
 
-- [ ] **Step 2: Créer la Release GitHub associée**
+- [x] **Step 2: Créer la Release GitHub associée** ✅
 
 Run:
 ```bash
@@ -279,7 +279,7 @@ gh release create v0.1.0 --title "v0.1.0" --notes "Première version du banc d'e
 ```
 Expected: l'URL de la release est affichée.
 
-- [ ] **Step 3: Vérifier que la release existe**
+- [x] **Step 3: Vérifier que la release existe** ✅ (Latest)
 
 Run: `gh release view v0.1.0 --json tagName,isLatest`
 Expected: `{"tagName":"v0.1.0","isLatest":true}`.
