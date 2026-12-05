@@ -115,19 +115,6 @@ En local, dans une base SQLite. Rien n'est envoyé sur un serveur.
 
 </details>
 
-<img src="assets/docs/separator.svg" alt="" width="100%">
-
-<!-- D2 : service externe (à utiliser avec prudence) -->
-## 📊 Statistiques (service externe)
-
-> [!WARNING]
-> Ce bloc dépend d'un service tiers (github-readme-stats). S'il tombe,
-> l'image ne s'affiche plus. À réserver aux projets « vitrine ».
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DjoAHP&repo=README-templates&theme=transparent" alt="Carte de stats (service externe)">
-</p>
-
 ---
 
-<p align="center"><em>Fin de l'aperçu — A1 · A2 · B2 · C1 · C2 · C3 · C5 · C6 · D2</em></p>
+<p align="center"><em>Fin de l'aperçu — A1 · A2 · B2 · C1 · C2 · C3 · C5 · C6</em></p>

@@ -8,8 +8,6 @@
       <stop offset="1" stop-color="#688ED6" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <!-- ligne fine, s'estompant aux extrémités -->
+  <!-- trait fin horizontal, dégradé estompé aux deux extrémités -->
   <rect x="0" y="7.25" width="1200" height="1.5" fill="url(#sepGrad)"/>
-  <!-- point central discret -->
-  <circle cx="600" cy="8" r="2.2" fill="#688ED6" fill-opacity="0.85"/>
 </svg>
