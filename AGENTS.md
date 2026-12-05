@@ -17,6 +17,11 @@ Quand l'utilisateur écrit quelque chose comme :
 L'agent doit **lire ce gabarit** et **rédiger le `README.md` du projet courant**
 en s'y conformant.
 
+Dans un **nouveau projet**, la copie du gabarit se trouve dans **`assets/docs/`**
+(ex. `assets/docs/LOGICIEL-PREMIUM.md`), aux côtés des éléments visuels. Le
+fichier **`AGENTS-PORTABLE.md`** de ce dépôt est la version courte à copier dans
+le projet pour que l'agent y connaisse cette procédure.
+
 ## 2. Correspondance déclencheur → gabarit
 
 | L'utilisateur dit… | Gabarit à lire | Nature |
@@ -31,7 +36,8 @@ en s'y conformant.
 
 ## 3. Procédure de génération d'un README
 
-1. **Lire** le gabarit choisi (dans `templates/`).
+1. **Lire** le gabarit choisi (dans un projet : `assets/docs/<NOM>.md` ; dans ce
+   dépôt-ci : `templates/<NOM>.md`).
 2. **Collecter** les valeurs nécessaires :
    - `{{APP_NAME}}` — nom de l'application / du projet.
    - `{{GITHUB_USER}}` — compte GitHub (ici : `DjoAHP`).
@@ -113,6 +119,8 @@ templates/       # Les gabarits (sources de vérité)
   LOGICIEL.md            # sobre
   LOGICIEL-PREMIUM.md    # riche
 assets/docs/     # Les assets à noms fixes (bannière, bouton, séparateur, gif…)
+AGENTS.md        # Ce fichier (mode d'emploi, ici)
+AGENTS-PORTABLE.md  # Version courte à copier dans chaque projet
 README.md        # Instance réelle (premium)
 README-PREMIUM.md
 PREVIEW.md       # Aperçu des techniques
