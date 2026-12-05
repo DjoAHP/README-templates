@@ -117,7 +117,7 @@ Expected: `{{ACCENT_COLOR}}`, `{{APP_NAME}}`, `{{DESCRIPTION}}`, `{{GITHUB_REPO}
 - Create: `.gitignore`
 - Create (via `git init`): dépôt `.git/`
 
-- [ ] **Step 1: Créer un `.gitignore` minimal**
+- [x] **Step 1: Créer un `.gitignore` minimal** ✅
 
 Écrire dans `/mnt/c/dev/ASSETS_RELEASE_gh/Template/.gitignore` :
 
@@ -131,17 +131,17 @@ Thumbs.db
 node_modules/
 ```
 
-- [ ] **Step 2: Initialiser le dépôt Git**
+- [x] **Step 2: Initialiser le dépôt Git** ✅
 
 Run: `cd /mnt/c/dev/ASSETS_RELEASE_gh/Template && git init -b main`
 Expected: « Initialized empty Git repository in .../Template/.git/ ».
 
-- [ ] **Step 3: Vérifier la branche**
+- [x] **Step 3: Vérifier la branche** ✅
 
 Run: `cd /mnt/c/dev/ASSETS_RELEASE_gh/Template && git branch --show-current`
 Expected: `main`.
 
-- [ ] **Step 4: Premier commit**
+- [x] **Step 4: Premier commit** ✅ (726e5f2)
 
 Run:
 ```bash
@@ -159,7 +159,7 @@ Expected: le commit inclut `templates/LOGICIEL.md`, `assets/docs/*`, `docs/super
 **Files:**
 - Create: `README.md`
 
-- [ ] **Step 1: Construire le README depuis le gabarit, rempli pour CE dépôt**
+- [x] **Step 1: Construire le README depuis le gabarit, rempli pour CE dépôt** ✅
 
 Valeurs : `APP_NAME` = `README Templates`, `GITHUB_USER` = `DjoAHP`, `GITHUB_REPO` = `README-templates`, `ACCENT_COLOR` = `688ED6`, `TAGLINE` = `Des en-têtes README réutilisables pour mes logiciels.`
 
@@ -214,12 +214,14 @@ animée s'intègre proprement dans la page.
 3. Remplacer tous les jetons `{{...}}` (nom, compte, dépôt, couleur, accroche, description).
 ```
 
-- [ ] **Step 2: Vérifier qu'il ne reste aucun jeton non rempli**
+- [x] **Step 2: Vérifier qu'il ne reste aucun jeton non rempli** ✅ (motif précis)
 
-Run: `grep -n '{{' /mnt/c/dev/ASSETS_RELEASE_gh/Template/README.md`
-Expected: aucune sortie.
+Run: `grep -nE '\{\{[A-Z_]+\}\}' /mnt/c/dev/ASSETS_RELEASE_gh/Template/README.md`
+Expected: aucune sortie (exit 1).
+NB : le motif cible les jetons réels `{{NOM}}` ; la mention de documentation
+littérale `` `{{...}}` `` de la section « Utilisation » n'est pas comptée (motif trop large sinon).
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit** ✅ (5f1c6de)
 
 Run:
 ```bash
