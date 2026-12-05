@@ -7,29 +7,20 @@
 # 🧪 Aperçu — README « premium »
 
 Cette page démontre, en conditions réelles, les techniques candidates pour enrichir
-le gabarit **Logiciel**. Chaque bloc est indépendant : dis-moi lesquels te plaisent.
+le gabarit **Logiciel**. Chaque bloc est indépendant.
 
 > [!NOTE]
 > **A1 — Bascule ton thème GitHub (☀️ / 🌙)** pour voir la bannière changer.
-> C'est la technique « image clair/sombre ».
+> C'est la technique « image clair/sombre » : une image pour le mode clair,
+> une autre pour le mode sombre.
 
 <div align="center">
 
-<!-- A1 : image différente selon le thème (ici 2 images distinctes pour que le changement soit visible) -->
-<img src="assets/docs/banner.webp#gh-light-mode-only" alt="Bannière (mode clair)" width="100%">
-<img src="assets/docs/logo.svg#gh-dark-mode-only" alt="Logo (mode sombre)" width="200">
+<!-- A1 : une bannière différente selon le thème -->
+<img src="assets/docs/banner_light.webp#gh-light-mode-only" alt="Bannière (mode clair)" width="100%">
+<img src="assets/docs/banner.webp#gh-dark-mode-only" alt="Bannière (mode sombre)" width="100%">
 
 <h1>Nom de l'application</h1>
-
-<!-- B1 + B3 : rangée de badges dynamiques, style « for-the-badge » -->
-<p>
-  <img src="https://img.shields.io/github/v/release/DjoAHP/README-templates?label=version&color=688ED6&filter=v*&style=for-the-badge" alt="Version" />
-  <img src="https://img.shields.io/github/downloads/DjoAHP/README-templates/total?label=downloads&color=688ED6&style=for-the-badge" alt="Téléchargements" />
-  <img src="https://img.shields.io/github/last-commit/DjoAHP/README-templates?label=last%20commit&color=688ED6&style=for-the-badge" alt="Dernier commit" />
-  <img src="https://img.shields.io/github/stars/DjoAHP/README-templates?label=stars&color=688ED6&style=for-the-badge" alt="Étoiles" />
-  <img src="https://img.shields.io/github/issues/DjoAHP/README-templates?label=issues&color=688ED6&style=for-the-badge" alt="Issues" />
-  <img src="https://img.shields.io/github/license/DjoAHP/README-templates?label=license&color=688ED6&style=for-the-badge" alt="Licence" />
-</p>
 
 <p><strong>Phrase d'accroche de l'application (2 lignes max).</strong></p>
 
@@ -50,7 +41,7 @@ le gabarit **Logiciel**. Chaque bloc est indépendant : dis-moi lesquels te plai
 
 </div>
 
-<!-- A2 : séparateur SVG maison (local, aucun service externe) -->
+<!-- A2 : séparateur SVG maison, discret (local, aucun service externe) -->
 <img src="assets/docs/separator.svg" alt="" width="100%">
 
 <p align="center">
@@ -139,4 +130,4 @@ En local, dans une base SQLite. Rien n'est envoyé sur un serveur.
 
 ---
 
-<p align="center"><em>Fin de l'aperçu — dis-moi les blocs A1 → D2 que tu veux garder.</em></p>
+<p align="center"><em>Fin de l'aperçu — A1 · A2 · B2 · C1 · C2 · C3 · C5 · C6 · D2</em></p>
