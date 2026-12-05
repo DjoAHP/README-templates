@@ -64,3 +64,10 @@ description, gif de démo).
 - [x] Q10. Gif démo : **optionnel** (à supprimer si absent ; emplacement prévu).
 
 ## Checklist décisions terminée → passage à la proposition de design
+
+## Résultat du banc d'essai (2026-12-05)
+- Rendu validé sur https://github.com/DjoAHP/README-templates
+- Badge dynamique actif : `version: v0.1.0` (release Latest)
+- Assets accessibles (HTTP 200) : banner.webp, logo.svg, windows.svg, demo.gif
+- Bouton Windows → releases/latest (302, OK)
+- Ajustements effectués : aucun
