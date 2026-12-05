@@ -73,6 +73,10 @@ S'il est absent, **supprime le bloc gif** au lieu de laisser une image cassée.
 - **Bannière clair/sombre** : `#gh-light-mode-only` / `#gh-dark-mode-only`
   n'agissent que sur GitHub (invisibles en aperçu local).
 - **Cache GitHub** : après avoir changé une image, ajouter `?v=N` à son URL.
+- **Aperçu d'un gabarit** : un fichier *gabarit* (dans `assets/docs/` ou
+  `templates/`) affiche ses images **cassées** sur GitHub, car ses chemins
+  (`assets/docs/...`) sont relatifs à la **racine** du projet. C'est **normal** :
+  le rendu réel s'obtient une fois le contenu copié en `README.md` à la racine.
 - `separator.svg` porte `#688ED6` en dur → l'éditer si l'accent change.
 - **Interdit** par GitHub : `<style>`, `<script>`, `<iframe>`.
 - **Séparateurs** : toujours `width="100%" height="4"`.

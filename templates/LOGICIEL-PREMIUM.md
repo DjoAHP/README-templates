@@ -2,9 +2,18 @@
   ============================================================
   EN-TÊTE README — GABARIT « LOGICIEL PREMIUM »
   Variante riche. Remplace tous les jetons {{...}} avant publication.
+
   Couleur par défaut : 688ED6 (à adapter à l'application).
   Bannière : banner_light.webp (clair) / banner.webp (sombre).
   Séparateur : separator.svg (couleur à éditer selon l'app).
+  Gif de démo : demo.gif (optionnel — voir le bloc commenté plus bas).
+
+  ⚠ APERÇU : ce fichier est un GABARIT, pas un README.
+  Les images utilisent des chemins RELATIFS À LA RACINE du projet
+  (« assets/docs/... »), car le README final y sera écrit. Ici, dans
+  « templates/ », GitHub les résout en « templates/assets/docs/... » :
+  elles apparaissent donc cassées, c'est NORMAL. Le rendu réel de ce
+  gabarit, une fois en place à la racine, se voit dans « README-PREMIUM.md ».
   ============================================================
 -->
 <div align="center">

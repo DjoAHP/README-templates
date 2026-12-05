@@ -98,6 +98,11 @@ Les **chemins restent relatifs et identiques** d'un dépôt à l'autre.
   `#gh-dark-mode-only` n'agissent que sur GitHub (sans effet en aperçu local).
 - **Cache GitHub** : après avoir remplacé une image, ajouter un suffixe `?v=N`
   sur l'URL pour forcer le rechargement.
+- **Aperçu d'un gabarit** : un fichier *gabarit* (`templates/<NOM>.md`) affiche
+  ses images **cassées** sur GitHub, car ses chemins (`assets/docs/...`) sont
+  relatifs à la **racine** du projet — GitHub les résout en
+  `templates/assets/docs/...` (404). C'est **normal** : le rendu réel se voit
+  une fois le contenu placé en `README.md` à la racine (cf. `README-PREMIUM.md`).
 - **Une seule couleur d'accent** par README ; `separator.svg` porte `#688ED6` en
   dur → l'éditer si l'accent change.
 - **Ne pas** utiliser `<style>`, `<script>`, `<iframe>` (interdits par GitHub).

@@ -88,7 +88,7 @@ badges dynamiques et des images clair/sombre directement sur GitHub.
 
 - `templates/LOGICIEL.md` — en-tête pour un dépôt de **logiciel** (avec exécutable).
 - `templates/LOGICIEL-PREMIUM.md` — variante **riche** (bannière clair/sombre, badges tech stack, sommaire, alertes).
-- `README-PREMIUM.md` — instance remplie du gabarit premium, servant d'exemple.
+- `README-PREMIUM.md` — instance remplie du gabarit premium : sert d'**aperçu visuel** du gabarit (un gabarit en lui-même affiche ses images cassées sur GitHub, car ses chemins sont relatifs à la racine du projet).
 
 ## 🚀 Utilisation
 

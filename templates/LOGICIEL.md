@@ -3,6 +3,12 @@
   EN-TÊTE README — GABARIT « LOGICIEL »
   Remplace tous les jetons {{...}} avant publication.
   Couleur par défaut : 688ED6 (à adapter à l'application).
+
+  ⚠ APERÇU : ce fichier est un GABARIT, pas un README.
+  Les images utilisent des chemins RELATIFS À LA RACINE du projet
+  (« assets/docs/... »), car le README final y sera écrit. Dans
+  « templates/ », GitHub les résout en « templates/assets/docs/... » :
+  elles apparaissent donc cassées, c'est NORMAL.
   ============================================================
 -->
 <div align="center">
