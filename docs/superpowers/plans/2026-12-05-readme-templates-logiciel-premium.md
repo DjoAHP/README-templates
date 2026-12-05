@@ -181,7 +181,7 @@ done
 ```
 Expected: `200` pour les trois.
 
-- [ ] **Step 3: Contrôle visuel** (en attente de confirmation utilisateur)
+- [x] **Step 3: Contrôle visuel** ✅ (confirmé par l'utilisateur)
 
 Run: `gh repo view DjoAHP/README-templates --web` (ou ouvrir `https://github.com/DjoAHP/README-templates/blob/main/README-PREMIUM.md`)
 À l'œil : bannière change avec le thème (clair/sombre), badge version bleu cliquable, badges tech stack, bouton Windows, séparateurs fins, sommaire, tableau de fonctionnalités, alertes `IMPORTANT` / `TIP`.
