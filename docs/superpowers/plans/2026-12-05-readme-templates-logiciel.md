@@ -236,12 +236,12 @@ git commit -m "docs: README banc d'essai (instance du gabarit Logiciel)"
 
 **Files:** aucun (opération distante)
 
-- [ ] **Step 1: Vérifier le nom disponible**
+- [x] **Step 1: Vérifier le nom disponible** ✅
 
 Run: `gh repo view DjoAHP/README-templates 2>&1 | head -1`
 Expected: « Could not resolve to a Repository » (nom libre). Si le nom est pris, choisir `DjoAHP/readme-templates` et adapter `GITHUB_REPO` dans `README.md`.
 
-- [ ] **Step 2: Créer le dépôt public et pousser en une commande**
+- [x] **Step 2: Créer le dépôt public et pousser en une commande** ✅
 
 Run:
 ```bash
@@ -250,7 +250,7 @@ gh repo create DjoAHP/README-templates --public --source=. --remote=origin --pus
 ```
 Expected: message de création + push réussi ; la branche `main` est sur le distant.
 
-- [ ] **Step 3: Vérifier**
+- [x] **Step 3: Vérifier** ✅ (public, main à jour)
 
 Run: `cd /mnt/c/dev/ASSETS_RELEASE_gh/Template && git remote -v && git log --oneline -1`
 Expected: `origin` → `https://github.com/DjoAHP/README-templates.git` ; un commit récent listé.
