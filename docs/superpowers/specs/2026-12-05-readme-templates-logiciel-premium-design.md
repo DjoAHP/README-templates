@@ -27,7 +27,7 @@ l'assainissement HTML de GitHub.
 | Bloc | Technique | Décision |
 |---|---|---|
 | **A1** | Bannière **clair/sombre** (`#gh-light-mode-only` / `#gh-dark-mode-only`) | ✅ Retenu — **validé visuellement** par l'utilisateur |
-| **A2** | Séparateur SVG **trait très fin** dégradé, estompé aux extrémités | ✅ Retenu (fin, sans élément central) |
+| **A2** | Séparateur SVG **trait fin** dégradé, estompé aux extrémités | ✅ Retenu (validé visuellement : viewBox 1200×4, trait 1.2px, affiché `height="4"`) |
 | **B1/B3** | Rangée de badges + style `for-the-badge` | ❌ Rejeté (« ne sert à rien ») |
 | **B2** | Badges **tech stack** avec logos (`?logo=…`) | ✅ Retenu |
 | **Ver.** | **Un seul** badge de version (style normal) | ✅ Retenu (décision (a)) |
@@ -120,7 +120,8 @@ banc d'essai (`README-PREMIUM.md`), lue sur GitHub, avec :
 |---|---|
 | Bannière clair/sombre invisible si GitHub ne gère pas les fragments | Validé visuellement par l'utilisateur ; repli = une seule bannière |
 | Ordre `#gh-light-mode-only` inversé | Convention : light = mode clair, dark = mode sombre |
-| Séparateur trop épais | Trait réduit (viewBox raccourci, hauteur 1) ; vérifié à l'aperçu |
+| Séparateur trop épais | Trait réglable via la hauteur ; validé visuellement (trait 1.2px, `height="4"`) |
+| Cache d'image GitHub (Camo) affiche une ancienne version | Ajouter un suffixe `?v=N` sur l'URL pour forcer le rechargement |
 | Séparateur en `#688ED6` figé | Documenté : à éditer dans `separator.svg` |
 | Jeton `{{...}}` oublié | Visible tel quel au rendu ; vérifié par grep |
 
